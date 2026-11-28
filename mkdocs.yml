@@ -23,6 +23,8 @@ validation:
 
 theme:
   name: material
+  logo: assets/logo.svg
+  favicon: assets/favicon.svg
   features:
     - navigation.sections
     - navigation.top
@@ -36,15 +38,15 @@ theme:
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: teal
-      accent: teal
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-night
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: teal
-      accent: teal
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
@@ -58,6 +60,9 @@ extra:
     - icon: material/web
       link: https://siphon-sip.org/
       name: SIPhon
+
+extra_css:
+  - assets/siphon.css
 
 nav:
   - Home: README.md

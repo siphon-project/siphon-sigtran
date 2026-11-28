@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/siphon-sigtran-reversed.png">
+    <img src="assets/siphon-sigtran.png" alt="SIPhon /sigtran" width="640">
+  </picture>
+</p>
+
 # siphon-sigtran
 
 [![CI](https://github.com/siphon-project/siphon-sigtran/actions/workflows/ci.yml/badge.svg)](https://github.com/siphon-project/siphon-sigtran/actions/workflows/ci.yml)

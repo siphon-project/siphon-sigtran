@@ -1,0 +1,16 @@
+/* SIPhon brand: ink #11161C, accent #E8541E */
+:root,
+[data-md-color-scheme="default"],
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #11161c;
+  --md-primary-fg-color--light: #4b5563;
+  --md-primary-fg-color--dark: #11161c;
+  --md-accent-fg-color: #e8541e;
+  --md-accent-fg-color--transparent: #e8541e1a;
+}
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #c2410c;
+}
+[data-md-color-scheme="slate"] {
+  --md-typeset-a-color: #e8541e;
+}
